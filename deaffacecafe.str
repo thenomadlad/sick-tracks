@@ -1,0 +1,16 @@
+$: note(`
+  <d e a f f a c e d e a f c a f e>*8,
+  d2 <c2 a1>
+`)
+  .sound("sawtooth:10")
+  .lpf("<1000 800 600 400 200!4 400 600 800 1000>")
+
+$: note("f2 e2").sound("gm_acoustic_bass")
+
+$: sound(`
+  bd!2 - bd,
+  hh*2 hh [- hh] hh,
+  ht [- ht] mt lt,
+  - sd - sd
+`)
+.bank("RolandTR808")
